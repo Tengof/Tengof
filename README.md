@@ -1,3 +1,4 @@
+# Hi, I'm Vincent
 
-  (https://www.codedex.io/@vincentfong6608/30-nites-of-code)  
-  ![@vincentfong6608 #30NitesOfCode](https://www.codedex.io/api/petStatus?user=vincentfong6608)
+Software Engineering & Business student at the
+University of Calgary.
